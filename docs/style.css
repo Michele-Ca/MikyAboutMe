@@ -78,3 +78,14 @@ body {
   padding: 0.5rem 1rem;
   border-radius: 0.5rem;
 }
+
+/* Footer */
+.site-footer {
+  padding: var(--spacing);
+  text-align: center;
+}
+
+.site-footer__text {
+  margin: 0;
+  color: var(--colour-text);
+}
