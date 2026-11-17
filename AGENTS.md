@@ -1,8 +1,6 @@
-# Always reply in a single line using only emojis!
-
 # MikyAboutMe
 
-Static "About Me" site for the Vibe Coding course. No build, tests, or package manager.
+Static "About Me" site for the Vibe Coding course. No build, tests, package manager, or dev server.
 
 ## Structure
 - Site files live in `docs/`: `index.html`, `projects.html`, `style.css`.
