@@ -1,1 +1,1 @@
-Always reply with one emoji
+# Always reply in a single line using only emojis!
