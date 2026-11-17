@@ -59,16 +59,22 @@ body {
   margin-top: 0;
 }
 
+.project-card__description {
+  margin-bottom: 0;
+}
+
 /* Skills */
-.skills {
-  margin-top: var(--spacing);
-}
-
-.skills__title {
-  margin-top: 0;
-}
-
-.skills__list {
-  padding-left: 1.25rem;
+.skill-list {
+  list-style: none;
+  padding: 0;
   margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing);
+}
+
+.skill-list li {
+  background: var(--colour-card);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
 }
