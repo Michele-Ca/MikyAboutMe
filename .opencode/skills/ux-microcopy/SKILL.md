@@ -1,6 +1,6 @@
 ---
 name: ux-microcopy
-description: Use when asked to improve, rewrite or review short interface text on a web page, such as headings, taglines, buttons, link labels or section intros. This skill only suggests alternatives and never edits files, so it fits rules against rewriting content.
+description: Use when asked to improve, rewrite or review short interface text on a web page, such as headings, taglines, buttons, link labels or section intros.
 ---
 
 Improve the microcopy (short interface text) the user points to, like a UX writer would.
