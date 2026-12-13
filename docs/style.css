@@ -1097,3 +1097,15 @@ body {
     transform: translateY(-4px);
   }
 }
+
+/* Compact navigation on small phones */
+@media (max-width: 22.5rem) {
+  .site-nav {
+    gap: 0.55rem;
+    padding-inline: 0.75rem;
+  }
+
+  .site-nav__link {
+    font-size: 0.78rem;
+  }
+}
