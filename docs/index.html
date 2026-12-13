@@ -8,28 +8,78 @@
 </head>
 <body>
   <!-- Shared navigation -->
-  <nav class="site-nav">
-    <a href="index.html" class="site-nav__link">Home</a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="index.html" class="site-nav__link" aria-current="page">Home</a>
     <a href="about.html" class="site-nav__link">About</a>
     <a href="projects.html" class="site-nav__link">Projects</a>
   </nav>
 
-  <main class="page">
-    <h1 class="page__title">Hello, I'm Miky</h1>
-    <p class="page__intro">Welcome to my about-me site.</p>
+  <header class="hero">
+    <div class="hero__scene" aria-hidden="true">
+      <span class="hero__stars"></span>
+      <span class="hero__sun"></span>
+      <span class="hero__range hero__range--far"></span>
+      <span class="hero__range hero__range--near"></span>
+    </div>
+    <div class="hero__inner">
+      <h1 class="hero__title">
+        <span class="hero__line hero__line--greeting">Hello, I'm</span>
+        <span class="hero__line hero__line--name">Miky</span>
+      </h1>
+      <p class="hero__intro">Welcome to my about-me site.</p>
+    </div>
+  </header>
 
-    <section class="skills">
-      <h2 class="page__title">Skills</h2>
+  <!-- Skill ticker -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span class="ticker__group">
+        <span class="ticker__item">Web design</span>
+        <span class="ticker__item">Content creation</span>
+        <span class="ticker__item">UX writing</span>
+        <span class="ticker__item">SEO</span>
+        <span class="ticker__item">Marketing</span>
+        <span class="ticker__item">Languages</span>
+      </span>
+      <span class="ticker__group">
+        <span class="ticker__item">Web design</span>
+        <span class="ticker__item">Content creation</span>
+        <span class="ticker__item">UX writing</span>
+        <span class="ticker__item">SEO</span>
+        <span class="ticker__item">Marketing</span>
+        <span class="ticker__item">Languages</span>
+      </span>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="skills" aria-labelledby="skills-heading">
+      <h2 class="section-heading" id="skills-heading">Skills</h2>
       <ul class="skill-list">
-        <li>Web design</li>
-        <li>Content creation</li>
-        <li>UX writing</li>
-        <li>Danish (A2)</li>
+        <li class="skill-list__item">
+          <span class="skill-list__name">Web design</span>
+        </li>
+        <li class="skill-list__item">
+          <span class="skill-list__name">Content creation</span>
+        </li>
+        <li class="skill-list__item">
+          <span class="skill-list__name">UX writing</span>
+        </li>
+        <li class="skill-list__item">
+          <span class="skill-list__name">SEO</span>
+        </li>
+        <li class="skill-list__item">
+          <span class="skill-list__name">Marketing</span>
+        </li>
+        <li class="skill-list__item">
+          <span class="skill-list__name">Languages</span>
+          <span class="skill-list__detail">Danish (A2)</span>
+        </li>
       </ul>
     </section>
 
-    <section class="projects">
-      <h2 class="page__title">Projects</h2>
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <h2 class="section-heading" id="projects-heading">Projects</h2>
       <div class="project-list">
         <article class="project-card">
           <h3 class="project-card__title">About Me website</h3>
@@ -39,6 +89,51 @@
           <h3 class="project-card__title">Motivational TikTok profile</h3>
           <p class="project-card__description">Short-form motivational content I create and analyse in my MSc thesis.</p>
         </article>
+      </div>
+    </section>
+
+    <section class="travel" id="travel" aria-labelledby="travel-heading">
+      <div class="travel__head">
+        <h2 class="section-heading" id="travel-heading">Travel</h2>
+        <p class="travel__intro">[TODO: one or two lines about my love of travelling]</p>
+      </div>
+      <div class="postcard-grid">
+        <details class="postcard postcard--dunes">
+          <summary class="postcard__summary">
+            <span class="postcard__scene" aria-hidden="true"></span>
+            <span class="postcard__stamp" aria-hidden="true"></span>
+            <span class="postcard__place">[TODO: destination]</span>
+            <span class="postcard__meta">[TODO: country, year]</span>
+          </summary>
+          <div class="postcard__body">
+            <p class="postcard__note">[TODO: a short note about this trip]</p>
+            <p class="postcard__memory">[TODO: favourite memory]</p>
+          </div>
+        </details>
+        <details class="postcard postcard--peaks">
+          <summary class="postcard__summary">
+            <span class="postcard__scene" aria-hidden="true"></span>
+            <span class="postcard__stamp" aria-hidden="true"></span>
+            <span class="postcard__place">[TODO: destination]</span>
+            <span class="postcard__meta">[TODO: country, year]</span>
+          </summary>
+          <div class="postcard__body">
+            <p class="postcard__note">[TODO: a short note about this trip]</p>
+            <p class="postcard__memory">[TODO: favourite memory]</p>
+          </div>
+        </details>
+        <details class="postcard postcard--coast">
+          <summary class="postcard__summary">
+            <span class="postcard__scene" aria-hidden="true"></span>
+            <span class="postcard__stamp" aria-hidden="true"></span>
+            <span class="postcard__place">[TODO: destination]</span>
+            <span class="postcard__meta">[TODO: country, year]</span>
+          </summary>
+          <div class="postcard__body">
+            <p class="postcard__note">[TODO: a short note about this trip]</p>
+            <p class="postcard__memory">[TODO: favourite memory]</p>
+          </div>
+        </details>
       </div>
     </section>
   </main>
