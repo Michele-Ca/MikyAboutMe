@@ -9,12 +9,13 @@
 <body>
   <!-- Shared navigation -->
   <nav class="site-nav" aria-label="Primary">
-    <a href="index.html" class="site-nav__link" aria-current="page">Home</a>
-    <a href="about.html" class="site-nav__link">About</a>
-    <a href="projects.html" class="site-nav__link">Projects</a>
+    <a href="#top" class="site-nav__link" aria-current="page">Home</a>
+    <a href="#skills" class="site-nav__link">Skills</a>
+    <a href="#projects" class="site-nav__link">Projects</a>
+    <a href="#travel" class="site-nav__link">Travel</a>
   </nav>
 
-  <header class="hero">
+  <header class="hero" id="top">
     <div class="hero__scene" aria-hidden="true">
       <span class="hero__stars"></span>
       <span class="hero__sun"></span>
@@ -53,7 +54,7 @@
   </div>
 
   <main class="page">
-    <section class="skills" aria-labelledby="skills-heading">
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
       <h2 class="section-heading" id="skills-heading">Skills</h2>
       <ul class="skill-list">
         <li class="skill-list__item">
@@ -73,7 +74,7 @@
         </li>
         <li class="skill-list__item">
           <span class="skill-list__name">Languages</span>
-          <span class="skill-list__detail">Danish (A2)</span>
+          <span class="skill-list__detail skill-list__detail--languages">Italian · English · French · German · Danish (A2)</span>
         </li>
       </ul>
     </section>
@@ -98,35 +99,39 @@
         <p class="travel__intro">[TODO: one or two lines about my love of travelling]</p>
       </div>
       <div class="postcard-grid">
-        <details class="postcard postcard--dunes">
+        <details class="postcard postcard--photo">
           <summary class="postcard__summary">
-            <span class="postcard__scene" aria-hidden="true"></span>
+            <span class="postcard__scene">
+              <img class="postcard__photo" src="images/south-korea.jpg" alt="Gyeongbokgung Palace in Seoul lit up at night" width="1000" height="562" loading="lazy" decoding="async">
+            </span>
             <span class="postcard__stamp" aria-hidden="true"></span>
-            <span class="postcard__place">[TODO: destination]</span>
-            <span class="postcard__meta">[TODO: country, year]</span>
+            <span class="postcard__place">South Korea</span>
+            <span class="postcard__meta">Place to visit</span>
           </summary>
           <div class="postcard__body">
-            <p class="postcard__note">[TODO: a short note about this trip]</p>
-            <p class="postcard__memory">[TODO: favourite memory]</p>
+            <p class="postcard__note">[TODO: what I want to see in South Korea]</p>
+            <p class="postcard__memory">[TODO: why this place is on my list]</p>
           </div>
         </details>
-        <details class="postcard postcard--peaks">
+        <details class="postcard postcard--photo">
           <summary class="postcard__summary">
-            <span class="postcard__scene" aria-hidden="true"></span>
+            <span class="postcard__scene">
+              <img class="postcard__photo" src="images/japan.jpg" alt="Mount Fuji and cherry blossoms at Lake Kawaguchi, Japan" width="1000" height="669" loading="lazy" decoding="async">
+            </span>
             <span class="postcard__stamp" aria-hidden="true"></span>
-            <span class="postcard__place">[TODO: destination]</span>
-            <span class="postcard__meta">[TODO: country, year]</span>
+            <span class="postcard__place">Japan</span>
+            <span class="postcard__meta">Place to visit</span>
           </summary>
           <div class="postcard__body">
-            <p class="postcard__note">[TODO: a short note about this trip]</p>
-            <p class="postcard__memory">[TODO: favourite memory]</p>
+            <p class="postcard__note">[TODO: what I want to see in Japan]</p>
+            <p class="postcard__memory">[TODO: why this place is on my list]</p>
           </div>
         </details>
         <details class="postcard postcard--coast">
           <summary class="postcard__summary">
             <span class="postcard__scene" aria-hidden="true"></span>
             <span class="postcard__stamp" aria-hidden="true"></span>
-            <span class="postcard__place">[TODO: destination]</span>
+            <span class="postcard__place">[TODO: next destination]</span>
             <span class="postcard__meta">[TODO: country, year]</span>
           </summary>
           <div class="postcard__body">
@@ -135,6 +140,11 @@
           </div>
         </details>
       </div>
+      <p class="travel__credit">
+        Photos:
+        <a class="travel__credit-link" href="https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace_at_Night.jpg" rel="noopener">“Gyeongbokgung Palace at Night”</a> by Lunisaa (<a class="travel__credit-link" href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>) and
+        <a class="travel__credit-link" href="https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_1.JPG" rel="noopener">“Lake Kawaguchiko Sakura Mount Fuji 1”</a> by Midori (<a class="travel__credit-link" href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a>), via Wikimedia Commons. Images cropped.
+      </p>
     </section>
   </main>
 
