@@ -33,12 +33,18 @@ body {
   background-image: radial-gradient(var(--colour-dot) 1px, transparent 1px);
   background-size: 22px 22px;
   color: var(--colour-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 /* Focus */
 :focus-visible {
   outline: 2px solid var(--colour-accent);
   outline-offset: 3px;
+}
+
+/* Link colour transitions */
+a {
+  transition: color 0.2s ease;
 }
 
 /* Navigation */
@@ -52,17 +58,19 @@ body {
 }
 
 .site-nav__link {
+  display: inline-block;
   color: var(--colour-text);
   text-decoration: none;
   font-size: 0.95rem;
   padding: 0.25rem 0;
   border-bottom: 2px solid transparent;
-  transition: border-color 0.15s ease, color 0.15s ease;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .site-nav__link:hover {
   color: var(--colour-accent);
   border-bottom-color: var(--colour-accent);
+  transform: translateY(-2px);
 }
 
 .site-nav__link[aria-current="page"] {
@@ -211,13 +219,18 @@ body {
   padding: 1.75rem;
   border: 1px solid var(--colour-border);
   border-radius: var(--radius);
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .project-card:hover {
   border-color: var(--colour-accent);
-  transform: translateY(-4px);
-  box-shadow: 0 12px 28px var(--colour-shadow);
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px var(--colour-shadow), 0 0 0 3px var(--colour-glow);
+}
+
+/* Project card title hover */
+.project-card:hover .project-card__title {
+  color: var(--colour-accent);
 }
 
 .project-card__title {
@@ -227,12 +240,58 @@ body {
   line-height: 1.2;
   letter-spacing: -0.01em;
   font-weight: 700;
+  transition: color 0.25s ease;
 }
 
 .project-card__description {
   margin: 0;
   color: var(--colour-muted);
   line-height: 1.55;
+  transition: color 0.25s ease;
+}
+
+/* Project card description hover */
+.project-card:hover .project-card__description {
+  color: var(--colour-text);
+}
+
+/* Buttons */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.15rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--colour-text);
+  background: var(--colour-accent);
+  border: 1px solid var(--colour-accent);
+  border-radius: var(--radius);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  color: var(--colour-surface);
+  background: var(--colour-text);
+  border-color: var(--colour-text);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px var(--colour-shadow);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Project card description hover */
+.project-card:hover .project-card__description {
+  color: var(--colour-text);
 }
 
 /* Footer */
@@ -291,6 +350,68 @@ body {
     opacity: 1;
     transform: translateX(0);
   }
+}
+
+/* Section reveal */
+@keyframes section-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section reveal rules */
+.skills,
+.projects,
+.site-footer {
+  animation: section-reveal 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+/* Section reveal stagger */
+.skills {
+  animation-delay: 0.1s;
+}
+
+.projects {
+  animation-delay: 0.25s;
+}
+
+.site-footer {
+  animation-delay: 0.4s;
+}
+
+/* Project card reveal */
+@keyframes card-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Project card reveal rules */
+.project-card {
+  animation: card-reveal 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+/* Project card reveal stagger */
+.project-card:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.project-card:nth-child(2) {
+  animation-delay: 0.42s;
+}
+
+.project-card:nth-child(3) {
+  animation-delay: 0.54s;
 }
 
 /* Reduced motion */
