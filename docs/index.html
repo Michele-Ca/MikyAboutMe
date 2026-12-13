@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Miky About Me</title>
+  <title>Michele About Me</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Shared navigation -->
   <nav class="site-nav" aria-label="Primary">
     <a href="#top" class="site-nav__link" aria-current="page">Home</a>
+    <a href="#about" class="site-nav__link">About</a>
     <a href="#skills" class="site-nav__link">Skills</a>
     <a href="#projects" class="site-nav__link">Projects</a>
     <a href="#travel" class="site-nav__link">Travel</a>
@@ -25,9 +26,9 @@
     <div class="hero__inner">
       <h1 class="hero__title">
         <span class="hero__line hero__line--greeting">Hello, I'm</span>
-        <span class="hero__line hero__line--name">Miky</span>
+        <span class="hero__line hero__line--name">Michele</span>
       </h1>
-      <p class="hero__intro">Welcome to my about-me site.</p>
+      <p class="hero__intro">Italian, language graduate from Ca' Foscari in Venice, now studying Web Communication Design at SDU.</p>
     </div>
   </header>
 
@@ -54,8 +55,30 @@
   </div>
 
   <main class="page">
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <h2 class="section-heading" id="about-heading">About</h2>
+      <div class="about__grid">
+        <p class="about__lead">I'm Michele — Italian, a language graduate, and a Master's student in Web Communication Design. I like turning ideas into words, and words into experiences.</p>
+        <dl class="about__facts">
+          <div class="about__fact">
+            <dt class="about__term">From</dt>
+            <dd class="about__detail">Italy</dd>
+          </div>
+          <div class="about__fact">
+            <dt class="about__term">BA</dt>
+            <dd class="about__detail">Language Sciences · Ca' Foscari University of Venice</dd>
+          </div>
+          <div class="about__fact">
+            <dt class="about__term">Now</dt>
+            <dd class="about__detail">Master's in Web Communication Design · SDU</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
     <section class="skills" id="skills" aria-labelledby="skills-heading">
       <h2 class="section-heading" id="skills-heading">Skills</h2>
+      <p class="section-intro">The mix of skills I use to turn ideas into clear, engaging experiences online.</p>
       <ul class="skill-list">
         <li class="skill-list__item">
           <span class="skill-list__name">Web design</span>
@@ -81,75 +104,120 @@
 
     <section class="projects" id="projects" aria-labelledby="projects-heading">
       <h2 class="section-heading" id="projects-heading">Projects</h2>
+      <p class="section-intro">A few things I've built, written and grown online.</p>
       <div class="project-list">
         <article class="project-card">
           <h3 class="project-card__title">About Me website</h3>
           <p class="project-card__description">My personal site, built with AI-assisted coding in the Vibe Coding course.</p>
         </article>
-        <article class="project-card">
+        <a class="project-card project-card--link" href="https://www.tiktok.com/@_miky29_" target="_blank" rel="noopener noreferrer">
           <h3 class="project-card__title">Motivational TikTok profile</h3>
-          <p class="project-card__description">Short-form motivational content I create and analyse in my MSc thesis.</p>
-        </article>
+          <p class="project-card__description">A profile sharing motivational content on TikTok.</p>
+          <span class="project-card__cta" aria-hidden="true">Visit the profile ↗</span>
+        </a>
       </div>
     </section>
 
     <section class="travel" id="travel" aria-labelledby="travel-heading">
       <div class="travel__head">
         <h2 class="section-heading" id="travel-heading">Travel</h2>
-        <p class="travel__intro">[TODO: one or two lines about my love of travelling]</p>
+        <p class="travel__intro">I travel to collect places, faces and stories — and to prove that the best souvenirs are the ones you can't put in a suitcase.</p>
       </div>
-      <div class="postcard-grid">
-        <details class="postcard postcard--photo">
-          <summary class="postcard__summary">
-            <span class="postcard__scene">
-              <img class="postcard__photo" src="images/south-korea.jpg" alt="Gyeongbokgung Palace in Seoul lit up at night" width="1000" height="562" loading="lazy" decoding="async">
-            </span>
-            <span class="postcard__stamp" aria-hidden="true"></span>
-            <span class="postcard__place">South Korea</span>
-            <span class="postcard__meta">Place to visit</span>
-          </summary>
-          <div class="postcard__body">
-            <p class="postcard__note">[TODO: what I want to see in South Korea]</p>
-            <p class="postcard__memory">[TODO: why this place is on my list]</p>
-          </div>
-        </details>
-        <details class="postcard postcard--photo">
-          <summary class="postcard__summary">
-            <span class="postcard__scene">
-              <img class="postcard__photo" src="images/japan.jpg" alt="Mount Fuji and cherry blossoms at Lake Kawaguchi, Japan" width="1000" height="669" loading="lazy" decoding="async">
-            </span>
-            <span class="postcard__stamp" aria-hidden="true"></span>
-            <span class="postcard__place">Japan</span>
-            <span class="postcard__meta">Place to visit</span>
-          </summary>
-          <div class="postcard__body">
-            <p class="postcard__note">[TODO: what I want to see in Japan]</p>
-            <p class="postcard__memory">[TODO: why this place is on my list]</p>
-          </div>
-        </details>
-        <details class="postcard postcard--coast">
-          <summary class="postcard__summary">
-            <span class="postcard__scene" aria-hidden="true"></span>
-            <span class="postcard__stamp" aria-hidden="true"></span>
-            <span class="postcard__place">[TODO: next destination]</span>
-            <span class="postcard__meta">[TODO: country, year]</span>
-          </summary>
-          <div class="postcard__body">
-            <p class="postcard__note">[TODO: a short note about this trip]</p>
-            <p class="postcard__memory">[TODO: favourite memory]</p>
-          </div>
-        </details>
+
+      <div class="travel__group">
+        <h3 class="travel__subheading">Places to visit</h3>
+        <div class="postcard-grid">
+          <details class="postcard postcard--photo">
+            <summary class="postcard__summary">
+              <span class="postcard__scene">
+                <img class="postcard__photo" src="images/south-korea.jpg" alt="Hyangwonjeong pavilion and autumn foliage at Gyeongbokgung Palace, Seoul" width="1000" height="750" loading="lazy" decoding="async">
+              </span>
+              <span class="postcard__stamp" aria-hidden="true"></span>
+              <span class="postcard__place">South Korea</span>
+              <span class="postcard__meta">Place to visit</span>
+            </summary>
+            <div class="postcard__body">
+              <p class="postcard__note">I want to see Gyeongbokgung in autumn, eat tteokbokki from a street stall and take the train to Busan with no plan at all.</p>
+              <p class="postcard__memory">Dream plan: hanbok, a palace at golden hour, and a bowl of cold noodles in Seoul.</p>
+            </div>
+          </details>
+          <details class="postcard postcard--photo">
+            <summary class="postcard__summary">
+              <span class="postcard__scene">
+                <img class="postcard__photo" src="images/japan.jpg" alt="Mount Fuji at sunset, Japan" width="1000" height="666" loading="lazy" decoding="async">
+              </span>
+              <span class="postcard__stamp" aria-hidden="true"></span>
+              <span class="postcard__place">Japan</span>
+              <span class="postcard__meta">Place to visit</span>
+            </summary>
+            <div class="postcard__body">
+              <p class="postcard__note">Cherry blossoms around Lake Kawaguchi, a slow train through the mountains, and as many bowls of ramen as three days allow.</p>
+              <p class="postcard__memory">Dream plan: watch Mount Fuji turn pink at sunrise, then get lost in a Kyoto alley.</p>
+            </div>
+          </details>
+        </div>
       </div>
-      <p class="travel__credit">
-        Photos:
-        <a class="travel__credit-link" href="https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace_at_Night.jpg" rel="noopener">“Gyeongbokgung Palace at Night”</a> by Lunisaa (<a class="travel__credit-link" href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>) and
-        <a class="travel__credit-link" href="https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_1.JPG" rel="noopener">“Lake Kawaguchiko Sakura Mount Fuji 1”</a> by Midori (<a class="travel__credit-link" href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a>), via Wikimedia Commons. Images cropped.
-      </p>
+
+      <div class="travel__group">
+        <h3 class="travel__subheading">Places I've been</h3>
+        <div class="travel-log">
+          <article class="travel-log__entry">
+            <div class="travel-log__place">
+              <p class="travel-log__meta"><span class="travel-log__index">01</span> Italy</p>
+              <h4 class="travel-log__city">Rome</h4>
+            </div>
+            <div class="travel-log__body">
+              <p class="travel-log__story">I got deliberately lost between the Colosseum and Trastevere, then followed a waiter's advice to a tiny trattoria with no menu. It was the best carbonara of my life.</p>
+              <p class="travel-log__memory"><span class="travel-log__label">Favourite memory</span>Throwing a coin into the Trevi Fountain at midnight, with the square almost empty.</p>
+            </div>
+          </article>
+          <article class="travel-log__entry">
+            <div class="travel-log__place">
+              <p class="travel-log__meta"><span class="travel-log__index">02</span> France</p>
+              <h4 class="travel-log__city">Paris</h4>
+            </div>
+            <div class="travel-log__body">
+              <p class="travel-log__story">I climbed to Montmartre at sunrise with a paper cup of coffee and watched the city wake up below. The afternoon disappeared in a second-hand bookshop on the Seine.</p>
+              <p class="travel-log__memory"><span class="travel-log__label">Favourite memory</span>A sudden rainstorm under the Eiffel Tower, sharing a stranger's umbrella until it passed.</p>
+            </div>
+          </article>
+          <article class="travel-log__entry">
+            <div class="travel-log__place">
+              <p class="travel-log__meta"><span class="travel-log__index">03</span> United Kingdom</p>
+              <h4 class="travel-log__city">London</h4>
+            </div>
+            <div class="travel-log__body">
+              <p class="travel-log__story">I walked from Camden to the South Bank along the canal, past bookshops, street food and a man playing jazz under a bridge. Then it rained, and nobody seemed to mind.</p>
+              <p class="travel-log__memory"><span class="travel-log__label">Favourite memory</span>The Thames lighting up at dusk from the Millennium Bridge.</p>
+            </div>
+          </article>
+          <article class="travel-log__entry">
+            <div class="travel-log__place">
+              <p class="travel-log__meta"><span class="travel-log__index">04</span> Egypt</p>
+              <h4 class="travel-log__city">Cairo</h4>
+            </div>
+            <div class="travel-log__body">
+              <p class="travel-log__story">I bargained for a scarf in Khan el-Khalili, drank mint tea with a shopkeeper, and watched the sun set behind the pyramids from a rooftop.</p>
+              <p class="travel-log__memory"><span class="travel-log__label">Favourite memory</span>The call to prayer rolling across the city at sunset.</p>
+            </div>
+          </article>
+          <article class="travel-log__entry">
+            <div class="travel-log__place">
+              <p class="travel-log__meta"><span class="travel-log__index">05</span> South Africa</p>
+              <h4 class="travel-log__city">Cape Town</h4>
+            </div>
+            <div class="travel-log__body">
+              <p class="travel-log__story">I drove along Chapman's Peak with the windows down, swam in the freezing Atlantic at Camps Bay, and ate seafood while the sun dropped into the ocean.</p>
+              <p class="travel-log__memory"><span class="travel-log__label">Favourite memory</span>Table Mountain appearing out of the clouds after a morning of fog.</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="site-footer__text">© 2026 Miky</p>
+    <p class="site-footer__text">© 2026 Michele</p>
   </footer>
 </body>
 </html>
